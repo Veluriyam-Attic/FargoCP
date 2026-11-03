@@ -1,0 +1,12 @@
+Config: {
+	DisplayName: Config
+
+	CallOfVoidCompat: {
+		Label: Call of Void compatability
+		Tooltip:
+			'''
+			Whether or not the Calamity Entropy Legacy crossmod content should apply to Call of Void
+			Does NOT contain any Call of Void exclusive content
+			'''
+	}
+}
