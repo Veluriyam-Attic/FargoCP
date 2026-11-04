@@ -488,6 +488,11 @@ CrossmodConfigs: {
 		Tooltip: Removes Exo Prisms and Ashes of Annihilation from Souls
 	}
 
+	crossmodRenewals: {
+		Label: "[i:CalamityMod/AstralSolution] Calamity Renewals"
+		Tooltip: Toggles Renewals added by other mods, such as the (Unofficial) Calamity/Fargo's Souls DLC
+	}
+
 	nightWither: {
 		Label: "[i:FargowiltasSouls/GalacticGlobe] (Moon Lord) Nightwither"
 		Tooltip:
