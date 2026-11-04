@@ -557,6 +557,11 @@ CrossmodConfigs: {
 		Tooltip: 移除魂配方中的星流晶体和湮灭余烬
 	}
 
+	crossmodRenewals: {
+		Label: "[i:CalamityMod/AstralSolution] 灾厄环境领域物品"
+		Tooltip: 切换其他模组添加的环境领域物品，如非官方Fargo灾厄魔石
+	}
+
 	nightWither: {
 		Label: "[i:FargowiltasSouls/GalacticGlobe] 夜魇"
 		Tooltip:
