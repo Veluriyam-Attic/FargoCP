@@ -282,7 +282,7 @@ TyrantSoul: {
 		[i:CalamityEnchantments/ExaltationForce] 受到致命伤害会将你复活并使你5秒内免疫所有伤害
 		召唤[i:CalamityEnchantments/GloomForce] 鮟鱇、六只触手和三只红恶魔， [i:CalamityEnchantments/SynthesisForce] 钨钢无人机和六个宝石碎片
 		获得异世裂片、噬宇之傲、圣魂归寂、幻灭心元石和猎魂鲨齿项链的效果
-		“于是最后这片大地再次归于沉寂……”
+		[ceffect/calamity:“于是最后这片大地再次归于沉寂……”]
 		'''
 }
 
@@ -296,7 +296,7 @@ EnchantmentNewText: {
 	Daedalus: "'Icy magic envelopes you...'"
 	Reaver: "'A thorny death awaits your enemies...'"
 	//	Hydrothermic: ""
-	Wulfrum: "'Not to be confused with Tungsten魔石…'"
+	Wulfrum: “不要和钨魔石搞混了……”
 }
 
 ForceNewText: {
@@ -304,8 +304,8 @@ ForceNewText: {
 	DeathPlagueReaper: "[i:CalamityEnchantments/PlagueReaper2Enchant] 所有的减益会在敌怪之间传播"
 	LifePlaguebringer:
 		'''
-		[i:CalamityEnchantments/PlagueReaper2Enchant] 所有攻击会施加[cbuff:CalamityMod/Plague]减益
-		[i:CalamityEnchantments/PlagueReaper2Enchant] 瘟疫毒云会跟随你，并当附近有敌怪受到[cbuff:CalamityMod/Plague]减益时变大
+		[i:CalamityEnchantments/Plaguebringer2Enchant] 所有攻击会施加[cbuff:CalamityMod/Plague]减益
+		[i:CalamityEnchantments/Plaguebringer2Enchant] 瘟疫毒云会跟随你，并当附近有敌怪受到[cbuff:CalamityMod/Plague]减益时变大
 		'''
 	ExaltationIntergelactic:
 		'''
@@ -325,7 +325,7 @@ ForceNewText: {
 		'''
 		[i:CalamityEnchantments/AnarchalEnchant] 受到伤害时释放混沌细胞
 		[i:CalamityEnchantments/NihilplasmicEnchant] 投射一个承受160点伤害的护盾
-		[i:CalamityEnchantments/AnarchalEnchant][i:CalamityEnchantments/NihilplasmicEnchant] 所有攻击施加[cbuff:CalamityEntropy/VoidVirus]减益
+		[i:CalamityEnchantments/AnarchalEnchant][i:CalamityEnchantments/NihilplasmicEnchant] 所有攻击施加[cbuff:CalamityEntropyLegacy/VoidVirus]减益
 		'''
 	TyrantSoulMariviniumEffects: 获得异世裂片、噬宇之傲、圣魂归寂、幻灭心元石和幻妖龙牙项链的效果
 	NatureSmoldering: "[i:CalamityEnchantments/SmolderingEnchant] 召唤一条灼烬之尾攻击附近敌怪并施加[cbuff:OnFire3]减益"
@@ -398,10 +398,10 @@ MariviniumEnchant: {
 	Tooltip:
 		'''
 		获得2层可以各抵挡一次伤害的渊海护盾，第一层恢复需要36秒，第二层需要18秒
-		护盾破损时，治疗100点生命值，获得10秒[cbuff:CalamityEntropy/AbyssalWrath]增益，增加50%伤害
+		护盾破损时，治疗100点生命值，获得10秒[cbuff:CalamityEntropyLegacy/AbyssalWrath]增益，增加50%伤害
 		护盾只会抵挡高于50点伤害的攻击
 		六只触手会窃取敌怪生命值来治疗你
-		[i:CalamityEntropy/WyrmToothNecklace] 获得幻妖龙牙项链的效果
+		[WyrmToothNecklace] 获得幻妖龙牙项链的效果
 		'''
 }
 
@@ -428,10 +428,10 @@ NihilplasmicEnchant: {
 EntropyTwinsTooltips: {
 	Active: 激活
 	Inactive: 未激活
-	Anarchal1: 装备噬虚魔石，所有攻击施加[cbuff:CalamityEntropy/VoidVirus]减益
-	Anarchal2: 如果你或另一位同队伍的玩家有噬虚魔石，则全队攻击均能施加[cbuff:CalamityEntropy/VoidVirus]减益
-	Nihilplasmic1: 装备混沌魔石, 所有攻击施加[cbuff:CalamityEntropy/VoidVirus]减益
-	Nihilplasmic2: 如果你或另一位同队伍的玩家有混沌魔石，则全队攻击均能施加[cbuff:CalamityEntropy/VoidVirus]减益
+	Anarchal1: 装备噬虚魔石，所有攻击施加[cbuff:CalamityEntropyLegacy/VoidVirus]减益
+	Anarchal2: 如果你或另一位同队伍的玩家有噬虚魔石，则全队攻击均能施加[cbuff:CalamityEntropyLegacy/VoidVirus]减益
+	Nihilplasmic1: 装备混沌魔石, 所有攻击施加[cbuff:CalamityEntropyLegacy/VoidVirus]减益
+	Nihilplasmic2: 如果你或另一位同队伍的玩家有混沌魔石，则全队攻击均能施加[cbuff:CalamityEntropyLegacy/VoidVirus]减益
 }
 
 SmolderingEnchant: {
@@ -484,4 +484,216 @@ EndobsidianEnchant: {
 		（无论敌人是已带有着火减益，还是这次攻击让其着火，效果都会生效）
 		[i:Clamity/MetalWings] 受到伤害时恢复部分飞行时间
 		'''
+}
+
+CinderQuiver: {
+	DisplayName: 无尽余烬箭袋
+	Tooltip: "{$Mods.CalamityMod.Items.Ammo.CinderArrow.Tooltip}"
+}
+
+IcicleQuiver: {
+	DisplayName: 无尽冰锥箭袋
+	Tooltip: "{$Mods.CalamityMod.Items.Ammo.IcicleArrow.Tooltip}"
+}
+
+BloodfireQuiver: {
+	DisplayName: 无尽血炎箭袋
+	Tooltip: "{$Mods.CalamityMod.Items.Ammo.BloodfireArrow.Tooltip}"
+}
+
+ElysianQuiver: {
+	DisplayName: 无尽极乐箭袋
+	Tooltip: "{$Mods.CalamityMod.Items.Ammo.ElysianArrow.Tooltip}"
+}
+
+SproutingQuiver: {
+	DisplayName: 无尽春芽箭袋
+	Tooltip: "{$Mods.CalamityMod.Items.Ammo.SproutingArrow.Tooltip}"
+}
+
+VanquisherQuiver: {
+	DisplayName: 无尽征戮箭袋
+	Tooltip: "{$Mods.CalamityMod.Items.Ammo.VanquisherArrow.Tooltip}"
+}
+
+VeriumQuiver: {
+	DisplayName: 无尽钫箭袋
+	Tooltip: "{$Mods.CalamityMod.Items.Ammo.VeriumBolt.Tooltip}"
+}
+
+CalamityArrow: {
+	DisplayName: 灾厄混合箭袋
+	Tooltip:
+		'''
+		高速箭矢在命中后分裂为三支额外箭矢
+		召唤净化之光、天降冰锥、撕裂虚空并标记命中的敌人
+		射出箭矢将消耗生命值，但加快自然生命再生速度
+		箭矢无视8点防御，净化之光无视15点防御
+		施加多种减益
+		'''
+}
+
+BubonicPouch: {
+	DisplayName: 无尽鼠疫弹袋
+	Tooltip: "{$Mods.CalamityMod.Items.Ammo.BubonicRound.Tooltip}"
+}
+
+BloodfirePouch: {
+	DisplayName: 无尽血炎弹袋
+	Tooltip: "{$Mods.CalamityMod.Items.Ammo.BloodfireBullet.Tooltip}"
+}
+
+DryadsPouch: {
+	DisplayName: 无尽树妖之泪弹袋
+	Tooltip: "{$Mods.CalamityMod.Items.Ammo.DryadsTear.Tooltip}"
+}
+
+FlashPouch: {
+	DisplayName: 无尽眩晕弹袋
+	Tooltip: "{$Mods.CalamityMod.Items.Ammo.FlashRound.Tooltip}"
+}
+
+GodslayerPouch: {
+	DisplayName: 无尽弑神弹袋
+	Tooltip: "{$Mods.CalamityMod.Items.Ammo.GodSlayerSlug.Tooltip}"
+}
+
+HailstormPouch: {
+	DisplayName: 无尽冰雹风暴弹袋
+	Tooltip:  "{$Mods.CalamityMod.Items.Ammo.HailstormBullet.Tooltip}"
+}
+
+HallowPointPouch: {
+	DisplayName: 无尽神圣空尖弹袋
+	Tooltip:
+		'''
+		命中时释放圣光，将子弹的基础伤害提升至26
+		如果弹药被特殊枪械转化，则此效果不生效
+		'''
+}
+
+HolyFirePouch: {
+	DisplayName: 无尽圣火弹袋
+	Tooltip:  "{$Mods.CalamityMod.Items.Ammo.HolyFireBullet.Tooltip}"
+}
+
+HyperiusPouch: {
+	DisplayName: 无尽海伯里斯弹袋
+	Tooltip:  "{$Mods.CalamityMod.Items.Ammo.HyperiusBullet.Tooltip}"
+}
+
+MarksmanPouch: {
+	DisplayName: 无尽神射手弹袋
+	Tooltip:   "{$Mods.CalamityMod.Items.Ammo.MarksmanRound.Tooltip}"
+}
+
+CalamityBullet: {
+	DisplayName: 灾厄混合弹袋
+	Tooltip:
+		'''
+		在敌人与投掷出的硬币之间弹射，每次弹射都会提高伤害
+		命中时加快生命再生速度、释放圣光，距离越近爆炸威力越高，暴击时冰冻敌怪
+		每次命中都会额外发射一发子弹，其在命中时分裂出闪烁的色彩漩涡，并储存伤害
+		附近灾厄混合子弹越少，护甲穿透越高
+		施加众多减益
+		'''
+}
+
+RubberMortarBox: {
+	DisplayName: 无尽橡胶迫击炮弹火箭盒
+	Tooltip: 可由普通枪械使用
+}
+
+MortarBox: {
+	DisplayName: 无尽迫击炮弹火箭盒
+	Tooltip: 可由普通枪械使用
+}
+
+VoidQuiver: {
+	Tooltip: 靠近目标时重定向并分裂出虚湮碎片
+	DisplayName: 无尽虚湮箭袋
+}
+
+HiveQuiver: {
+	DisplayName: 无尽蜂息箭袋
+	Tooltip: 
+		'''
+		追踪的蜂蜡箭
+		击中后散射毒箭
+		'''
+}
+
+RockPouch: {
+	Tooltip: 只是一袋石头……
+	DisplayName: 无尽石头子弹袋
+}
+
+CondensedPouch: {
+	DisplayName: 无尽凝元弹袋
+	Tooltip: 射出凝元射线
+}
+
+HivePouch: {
+	DisplayName: 无尽蜂巢弹袋
+	Tooltip: 命中敌怪时释放追踪蜜蜂，蜜蜂施加[cbuff:Poisoned]减益，并无视敌怪50%防御
+}
+
+NegentropyPouch: {
+	DisplayName: 无尽逆熵弹袋
+	Tooltip: 击中后传送到目标周围并反复穿透目标
+}
+
+RustyBox: {
+	Tooltip: ""
+	DisplayName: 无尽锈蚀榴弹火箭盒
+}
+
+GodSlayerBox: {
+	Tooltip: 命中时产生大爆炸并给予附近敌怪[cbuff:CalamityEntropyLegacy/VoidTouch]减益
+	DisplayName: 无尽弑神者火箭盒
+}
+
+FrostfireQuiver: {
+	Tooltip: 击中时爆炸
+	DisplayName: 无尽寒狱箭袋
+}
+
+AstralRenewal: {
+	DisplayName: 星幻领域
+	Tooltip: 使一大片区域变为星辉瘟疫
+}
+
+AstralRenewalSupreme: {
+	DisplayName: 星幻维度
+	Tooltip: 使整个世界变为星辉瘟疫
+}
+
+CyanRenewal: {
+	DisplayName: 青色领域
+	Tooltip:
+		'''
+		使一大片区域变为冰封地狱（仅地狱中有效）
+		瞬间蒸发岩浆
+		'''
+}
+
+CyanRenewalSupreme: {
+	DisplayName: 青色维度
+	Tooltip:
+		'''
+		使整个世界变为冰封地狱
+		瞬间蒸发整个世界的岩浆
+		将所有狱石替换为冰封狱石（请提前储备）
+		你已经被警告过了
+		'''
+}
+
+XenoRenewal: {
+	DisplayName: 枯萎领域
+	Tooltip: 使一大片区域变为枯萎彗星瘟疫
+}
+
+XenoRenewalSupreme: {
+	DisplayName: 枯萎维度
+	Tooltip: 使整个世界变为枯萎彗星瘟疫
 }

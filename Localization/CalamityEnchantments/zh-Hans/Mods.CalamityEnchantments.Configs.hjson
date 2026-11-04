@@ -1,0 +1,12 @@
+Config: {
+	DisplayName: 配置
+
+	CallOfVoidCompat: {
+		Label: 虚空召唤（新灾熵）兼容
+		Tooltip:
+			'''
+			是否将旧灾熵联动模组内容应用于虚空召唤上
+			不包含任何虚空召唤的专属内容
+			'''
+	}
+}
